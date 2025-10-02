@@ -40,8 +40,8 @@ public class OnErrorMap implements CommandLineRunner {
 
     @Override
     public void run(String... args) throws Exception {
-        setDishes();
-        Error2();
+        //setDishes();
+        //Error2();
     }
 
     public void setDishes(){

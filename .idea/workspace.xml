@@ -5,25 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="37cd3887-5cd5-4f0f-913f-703bd4b3e14e" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/pe/ffernacu/Application.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/pe/ffernacu/CreateFlux.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/pe/ffernacu/CreateMono.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/pe/ffernacu/DefaultIfEmpty.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/pe/ffernacu/DoOnNext.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/pe/ffernacu/Filter.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/pe/ffernacu/FlatMap.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/pe/ffernacu/Map.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/pe/ffernacu/Range.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/pe/ffernacu/Take.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/pe/ffernacu/zipWith.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/pe/ffernacu/Parallel.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/pe/ffernacu/PublishOn.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/pe/ffernacu/SuscribeOn.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/pe/ffernacu/OnErrorMap.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/pe/ffernacu/OnErrorMap.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -77,22 +63,9 @@
       <command value="mvn clean compile" />
     </option>
   </component>
-  <component name="RunManager" selected="Application.OnErrorMap">
+  <component name="RunManager" selected="Application.Parallel">
     <configuration name="DefaultIfEmpty" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="pe.ffernacu.DefaultIfEmpty" />
-      <module name="spring-reactor-generic-commands" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="pe.ffernacu.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="Filter" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="pe.ffernacu.Filter" />
       <module name="spring-reactor-generic-commands" />
       <extension name="coverage">
         <pattern>
@@ -117,8 +90,8 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Take" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="pe.ffernacu.Take" />
+    <configuration name="Parallel" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="pe.ffernacu.Parallel" />
       <module name="spring-reactor-generic-commands" />
       <extension name="coverage">
         <pattern>
@@ -130,8 +103,21 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="zipWith" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="pe.ffernacu.zipWith" />
+    <configuration name="PublishOn" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="pe.ffernacu.PublishOn" />
+      <module name="spring-reactor-generic-commands" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="pe.ffernacu.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SuscribeOn" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="pe.ffernacu.SuscribeOn" />
       <module name="spring-reactor-generic-commands" />
       <extension name="coverage">
         <pattern>
@@ -144,19 +130,19 @@
       </method>
     </configuration>
     <list>
+      <item itemvalue="Application.Parallel" />
+      <item itemvalue="Application.PublishOn" />
+      <item itemvalue="Application.SuscribeOn" />
       <item itemvalue="Application.DefaultIfEmpty" />
-      <item itemvalue="Application.Filter" />
       <item itemvalue="Application.OnErrorMap" />
-      <item itemvalue="Application.Take" />
-      <item itemvalue="Application.zipWith" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.Parallel" />
+        <item itemvalue="Application.SuscribeOn" />
+        <item itemvalue="Application.PublishOn" />
         <item itemvalue="Application.OnErrorMap" />
         <item itemvalue="Application.DefaultIfEmpty" />
-        <item itemvalue="Application.Take" />
-        <item itemvalue="Application.Filter" />
-        <item itemvalue="Application.zipWith" />
       </list>
     </recent_temporary>
   </component>
